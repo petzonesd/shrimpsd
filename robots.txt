@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /agent/
 
 # AI answer engines and research crawlers are welcome.
 # Shrimp SD wants to be citable for San Diego shrimp questions.
