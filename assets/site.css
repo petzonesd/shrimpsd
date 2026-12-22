@@ -160,7 +160,7 @@ em{font-style:italic}
   background:var(--forest);color:rgba(248,245,237,.8);
   padding:40px 0 30px;margin-top:10px;font-size:15px;
 }
-.foot h4{
+.foot h2{
   font-family:var(--sans);font-size:13px;letter-spacing:.12em;text-transform:uppercase;
   color:#86b090;margin:0 0 10px;font-weight:650;
 }
