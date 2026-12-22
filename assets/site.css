@@ -1,7 +1,7 @@
 :root{
   --ink:#16201b;
   --ink-soft:#405047;
-  --ink-faint:#7a8a80;
+  --ink-faint:#5f6f65;
   --cream:#f8f5ed;
   --cream-2:#f1ece0;
   --paper:#fffdf8;
@@ -162,7 +162,7 @@ em{font-style:italic}
 }
 .foot h4{
   font-family:var(--sans);font-size:13px;letter-spacing:.12em;text-transform:uppercase;
-  color:var(--moss-light);margin:0 0 10px;font-weight:650;
+  color:#86b090;margin:0 0 10px;font-weight:650;
 }
 .foot a{color:rgba(248,245,237,.86);text-decoration:none}
 .foot a:hover{color:#fff;text-decoration:underline}
